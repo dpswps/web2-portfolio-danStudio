@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DANS STUDIO | Login</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/font.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="header__logo">
+        <img src="images/header_logo.png" alt="DANS STUDIO">
+      </a>
+      <nav class="header__nav">
+        <ul>
+          <li><a href="#">New</a></li>
+          <li><a href="#">Top</a></li>
+          <li><a href="#">Bottom</a></li>
+          <li><a href="#">Outer</a></li>
+          <li><a href="#">Acc</a></li>
+          <li><a href="#">All Product</a></li>
+          <li><a href="sub.html">Story</a></li>
+          <li><a href="#">Priview</a></li>
+        </ul>
+      </nav>
+      <div class="header__icons">
+        <a href="#" class="header__icon">
+          <img src="images/header_search_img.png" alt="search" width="30" height="30">
+        </a>
+        <a href="login.html" class="header__icon">
+          <img src="images/header_person_img.png" alt="login" width="30" height="30">
+        </a>
+        <a href="#" class="header__icon">
+          <img src="images/header_shopping_img.png" alt="cart" width="30" height="37">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="login-main">
+    <section class="login-hero">
+      <div class="login-hero__inner">
+        <div class="login-hero__titlebox">
+          <h1>로그인</h1>
+          <p>LOGIN</p>
+        </div>
+        <ul class="login-hero__breadcrumb">
+          <li>HOME</li>
+          <li>MEMBER</li>
+          <li>LOGIN</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="login-section">
+      <div class="login-section__inner">
+        <div class="login-section__heading">
+          <h2>LOGIN</h2>
+          <p>DANS STUDIO 회원이 되시면 쿠폰 내역, 위시리스트, 다양한 혜택과 쇼핑을 편리하게 누리실 수 있습니다.</p>
+        </div>
+
+        <form class="login-form" action="#" method="post">
+          <label class="login-form__field">
+            <span class="blind">아이디</span>
+            <input type="text" name="user-id" placeholder="아이디를 입력해주세요">
+          </label>
+
+          <label class="login-form__field login-form__field--password">
+            <span class="blind">비밀번호</span>
+            <input type="password" name="user-password" placeholder="비밀번호를 입력해주세요">
+            <button type="button" aria-label="비밀번호 보기"></button>
+          </label>
+
+          <label class="login-form__remember">
+            <input type="checkbox" name="remember-id">
+            <span>아이디 기억하기</span>
+          </label>
+
+          <button class="login-form__submit" type="submit">확인</button>
+
+          <div class="login-form__links">
+            <a href="#">회원가입하기</a>
+            <a href="#">비밀번호 찾기</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
